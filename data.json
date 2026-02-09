@@ -1,0 +1,167 @@
+[
+  {
+    "id": 1,
+    "type": "Sport",
+    "brand": "Nike",
+    "name": "Air Max 270",
+    "price": "85 000 ₸",
+    "mat": "Текстиль",
+    "color": "Black / White",
+    "desc": "Күнделікті жүруге және жеңіл жаттығуларға арналған заманауи кроссовка.",
+    "img": "https://images.unsplash.com/photo-1542291026-7eec264c27ff?w=600"
+  },
+  {
+    "id": 2,
+    "type": "Sport",
+    "brand": "Adidas",
+    "name": "Ultraboost 22",
+    "price": "92 000 ₸",
+    "mat": "Primeknit",
+    "color": "Blue / Orange",
+    "desc": "Жоғары технологиялы амортизациясы бар жүгіру аяқ киімі.",
+    "img": "https://images.unsplash.com/photo-1587563871167-1ee9c731aefb?w=600"
+  },
+  {
+    "id": 3,
+    "type": "Classic",
+    "brand": "Zara",
+    "name": "Leather Oxford",
+    "price": "45 000 ₸",
+    "mat": "Натуралды былғары",
+    "color": "Brown",
+    "desc": "Ресми кездесулерге арналған классикалық туфли.",
+    "img": "https://images.unsplash.com/photo-1614252235316-8c857d38b5f4?w=600"
+  },
+  {
+    "id": 4,
+    "type": "Casual",
+    "brand": "Puma",
+    "name": "RS-X Reinvent",
+    "price": "58 000 ₸",
+    "mat": "Замша / Сетка",
+    "color": "Multi Color",
+    "desc": "Ретро және футуристік стильдегі сәнді модель.",
+    "img": "https://images.unsplash.com/photo-1584735175315-9d5df23860e6?w=600"
+  },
+  {
+    "id": 5,
+    "type": "Casual",
+    "brand": "Reebok",
+    "name": "Club C 85",
+    "price": "39 000 ₸",
+    "mat": "Жұмсақ былғары",
+    "color": "Vintage White",
+    "desc": "Минималистік әрі ыңғайлы классикалық кроссовка.",
+    "img": "https://images.unsplash.com/photo-1539185441755-769473a23570?w=600"
+  },
+  {
+    "id": 6,
+    "type": "Sport",
+    "brand": "New Balance",
+    "name": "NB 574 Classic",
+    "price": "62 000 ₸",
+    "mat": "Замша / Сетка",
+    "color": "Grey",
+    "desc": "Жайлылық пен сапаны біріктірген танымал модель.",
+    "img": "https://images.unsplash.com/photo-1539185441755-769473a23570?w=600"
+  },
+  {
+    "id": 7,
+    "type": "Casual",
+    "brand": "Converse",
+    "name": "Chuck Taylor 70",
+    "price": "35 000 ₸",
+    "mat": "Канвас",
+    "color": "Black",
+    "desc": "Ешқашан сәннен қалмайтын легендарлы кеды.",
+    "img": "https://images.unsplash.com/photo-1491553895911-0055eca6402d?w=600"
+  },
+  {
+    "id": 8,
+    "type": "Casual",
+    "brand": "Vans",
+    "name": "Old Skool",
+    "price": "32 000 ₸",
+    "mat": "Замша / Канвас",
+    "color": "Navy Blue",
+    "desc": "Скейтер стиліндегі ыңғайлы аяқ киім.",
+    "img": "https://images.unsplash.com/photo-1525966222134-fcfa99b8ae77?w=600"
+  },
+  {
+    "id": 9,
+    "type": "Classic",
+    "brand": "Timberland",
+    "name": "6-Inch Premium",
+    "price": "115 000 ₸",
+    "mat": "Нубук",
+    "color": "Wheat",
+    "desc": "Су өткізбейтін, төзімді премиум бәтеңке.",
+    "img": "https://images.unsplash.com/photo-1542291026-7eec264c27ff?w=600"
+  },
+  {
+    "id": 10,
+    "type": "Sport",
+    "brand": "Asics",
+    "name": "Gel-Kayano 28",
+    "price": "78 000 ₸",
+    "mat": "Инженерлік сетка",
+    "color": "White / Flash",
+    "desc": "Аяқты жақсы ұстайтын кәсіби жүгіру аяқ киімі.",
+    "img": "https://images.unsplash.com/photo-1587563871167-1ee9c731aefb?w=600"
+  },
+  {
+    "id": 11,
+    "type": "Casual",
+    "brand": "Balenciaga",
+    "name": "Triple S",
+    "price": "450 000 ₸",
+    "mat": "Кожа / Меш",
+    "color": "Beige",
+    "desc": "Люкс сегментіндегі массивті кроссовка.",
+    "img": "https://images.unsplash.com/photo-1595950653106-6c9ebd614d3a?w=600"
+  },
+  {
+    "id": 12,
+    "type": "Classic",
+    "brand": "Ecco",
+    "name": "Citytray Derby",
+    "price": "88 000 ₸",
+    "mat": "Былғары",
+    "color": "Black",
+    "desc": "Скандинавиялық сапа мен стиль.",
+    "img": "https://images.unsplash.com/photo-1614252235316-8c857d38b5f4?w=600"
+  },
+  {
+    "id": 13,
+    "type": "Sport",
+    "brand": "Salomon",
+    "name": "Speedcross 5",
+    "price": "72 000 ₸",
+    "mat": "Gore-Tex",
+    "color": "Dark Grey",
+    "desc": "Таулы аймаққа арналған агрессивті аяқ киім.",
+    "img": "https://images.unsplash.com/photo-1584735175315-9d5df23860e6?w=600"
+  },
+  {
+    "id": 14,
+    "type": "Casual",
+    "brand": "Skechers",
+    "name": "D-Lites",
+    "price": "42 000 ₸",
+    "mat": "Синтетика / Кожа",
+    "color": "White / Silver",
+    "desc": "Өте жұмсақ, Memory Foam ұлтарағы бар модель.",
+    "img": "https://images.unsplash.com/photo-1539185441755-769473a23570?w=600"
+  },
+  {
+    "id": 15,
+    "type": "Sport",
+    "brand": "Nike",
+    "name": "React Infinity Run",
+    "price": "90 000 ₸",
+    "mat": "Flyknit",
+    "color": "Black / Volt",
+    "desc": "Ұзақ жүгіруге арналған жеңіл әрі серпімді аяқ киім.",
+    "img": "https://images.unsplash.com/photo-1600185365926-3a2ce3cdb9eb?w=600"
+  }
+]

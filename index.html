@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="kk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mega Sneaker Store</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="header-controls">
+    <h1>Premium Shoes Store</h1>
+
+    <div class="categories">
+        <button class="cat-btn active" data-cat="All">Барлығы</button>
+        <button class="cat-btn" data-cat="Sport">Спорт</button>
+        <button class="cat-btn" data-cat="Classic">Классика</button>
+        <button class="cat-btn" data-cat="Casual">Күнделікті</button>
+    </div>
+
+    <input type="text" id="searchInput" class="search-input"
+           placeholder="Үлгіні немесе брендті жазыңыз...">
+</div>
+<div class="product-grid" id="mainGrid"></div>
+<div class="modal-overlay" id="modalWindow">
+    <div class="modal-content">
+        <span class="close-x">&times;</span>
+        <img id="mImg">
+        <h2 id="mTitle"></h2>
+        <p id="mDesc"></p>
+
+        <div class="modal-grid">
+            <div class="info-box"><label>Материал</label><span id="mMat"></span></div>
+            <div class="info-box"><label>Түсі</label><span id="mColor"></span></div>
+            <div class="info-box"><label>Бренд</label><span id="mBrand"></span></div>
+            <div class="info-box"><label>Бағасы</label><span id="mPrice"></span></div>
+        </div>
+
+        <button class="btn-add">Себетке қосу</button>
+    </div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
